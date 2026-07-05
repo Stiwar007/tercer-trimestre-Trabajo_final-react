@@ -1,0 +1,19 @@
+# Dependencias de Node.js (Evita subir la carpeta pesada)
+node_modules/
+
+# Variables de entorno y credenciales privadas (Protege tus accesos de MySQL)
+.env
+
+# Archivos de registro y errores de npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Configuraciones locales de Editores (VS Code, etc.)
+.vscode/
+.idea/
+*.suo
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
