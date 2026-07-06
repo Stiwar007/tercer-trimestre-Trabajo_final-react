@@ -16,7 +16,7 @@ const SidebarApp = () => {
 
             <div className="p-4 md:p-6 border-b border-slate-800 flex flex-row md:flex-col items-center md:items-start justify-between md:justify-start gap-2">
                 <div>
-                    <h2 className="text-lg md:text-xl font-bold text-white tracking-tight">MiTienda App</h2>
+                    <h2 className="text-lg md:text-xl font-bold text-white tracking-tight">MiTienda</h2>
                     <span className="inline-flex items-center w-max px-2.5 py-0.5 rounded-full text-[10px] md:text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 capitalize mt-0.5">
                         Panel: {rol}
                     </span>

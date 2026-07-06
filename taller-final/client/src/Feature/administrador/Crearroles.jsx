@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import axios from 'react';
+import axios from 'axios';
 
 const CrearrolesApp = () => {
     const [datos, setDatos] = useState({
